@@ -36,8 +36,12 @@ CSRF_TRUSTED_ORIGINS = [
 # Tell the browser which origins are allowed to read our responses (CORS).
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
+    "http://16.179.128.141:3000",
 ]
 
+extra_origin = os.environ.get("CORS_EXTRA_ORIGIN")
+if extra_origin:
+    CORS_ALLOWED_ORIGINS.append(extra_origin)
 
 # Application definition
 

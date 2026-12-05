@@ -1,6 +1,8 @@
 services:
   backend:
-    build: ./backend
+    image: kosetti/nxttrendz-backend:v2
+    environment:
+      CORS_EXTRA_ORIGIN: http://13.239.43.33:3000
     ports:
       - "8000:8000"
     env_file:
