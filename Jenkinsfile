@@ -1,6 +1,3 @@
-
-nxttrendz/Jenkinsfile
-groovy
 pipeline {
     agent any
     environment {
